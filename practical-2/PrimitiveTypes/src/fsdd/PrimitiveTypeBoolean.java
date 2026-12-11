@@ -15,9 +15,9 @@ public class PrimitiveTypeBoolean {
 		//lets play monopoly!!!!
 		boolean passedGo = false;
 		
-		//check if the variable is true and if it is print "Collect £200"
+		//check if the variable is true and if it is print "Collect ï¿½200"
 		if(passedGo){
-			System.out.println("Collect £200 " + passedGo);
+			System.out.println("Collect ï¿½200 " + passedGo);
 		}
 		
 		/*
@@ -30,7 +30,7 @@ public class PrimitiveTypeBoolean {
 		 */
 		
 		if(!passedGo){
-			System.out.println("You have not passed GO DONOT Collect £200 " + passedGo);
+			System.out.println("You have not passed GO DONOT Collect ï¿½200 " + passedGo);
 		}
 		
 		/*
@@ -48,7 +48,7 @@ public class PrimitiveTypeBoolean {
 		 */
 		
 		if(passedGo == false){
-			System.out.println("This is the same as the code above You have not passed GO DONOT Collect £200 " + passedGo);
+			System.out.println("This is the same as the code above You have not passed GO DONOT Collect ï¿½200 " + passedGo);
 		}
 		
 		 /*
@@ -61,13 +61,13 @@ public class PrimitiveTypeBoolean {
 		
 		//now the variable is true
 		if(passedGo){
-			System.out.println("Collect £200 " + passedGo);
+			System.out.println("Collect ï¿½200 " + passedGo);
 		}
 		
 		
 		//the following "if statement" is identical to the one above
 		if(passedGo == true){
-			System.out.println("Collect another £200");
+			System.out.println("Collect another ï¿½200");
 		}
 		
 		
@@ -111,8 +111,9 @@ public class PrimitiveTypeBoolean {
 		 
 				
 		
-//		boolean answer = isTheFirstParameterGreaterThanTheSecondParameter(a, b);
+		boolean answer = isTheFirstParameterGreaterThanTheSecondParameter(a, b);
 		
+		System.out.println(answer);
 		
 		/*
 		 * Write an if statement to check your result
@@ -160,5 +161,13 @@ public class PrimitiveTypeBoolean {
 			System.out.println("It's NOT time to celebrate");
 		}
 		
+	}
+
+	private static boolean isTheFirstParameterGreaterThanTheSecondParameter(int a, int b) {
+		if(a > b) {
+			return true;
+		} else {
+			return false;
+		}
 	}
 }

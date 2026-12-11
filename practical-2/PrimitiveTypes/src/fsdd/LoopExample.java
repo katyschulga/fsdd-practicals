@@ -126,6 +126,15 @@ public class LoopExample {
 		 * Add code below here
 		 */
 		
+		int largestValue = 0;
+
+		for (int value : data) {
+			if (value > largestValue) {
+				largestValue = value;
+			}
+		}
+
+		System.out.println(largestValue);
 		
 
 	}// end of main block

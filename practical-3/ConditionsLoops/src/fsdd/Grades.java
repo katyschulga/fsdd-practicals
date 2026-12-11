@@ -1,5 +1,7 @@
 package fsdd;
 
+import java.util.Arrays;
+
 //imports appear here before the class definition but after the package definition
 
 public class Grades {
@@ -22,6 +24,53 @@ public class Grades {
 		 * d) the number of students that got 70% or more
 		 * 
 		 */
+
+		double mean;
+		int totalMarks = 0;
+		int median;
+		int lessThan40Count = 0;
+		int seventyOrMore = 0;
+
+		for (int mark : studentMarks) {
+			totalMarks += mark;
+		}
+
+		mean = (double) totalMarks/studentMarks.length;
+
+		System.out.println("The mean mark is: " + mean);
+
+		Arrays.sort(studentMarks);
+
+        if (studentMarks.length % 2 == 0) {
+
+            // Even number of marks:
+            // find the two middle values and average them
+
+         median = (studentMarks[studentMarks.length / 2 - 1] + studentMarks[studentMarks.length / 2]) / 2;
+
+        } else {
+
+            // Odd number of marks:
+            // take the single middle value
+
+            median = studentMarks[studentMarks.length / 2];
+        }
+
+        System.out.println("The median mark is: " + median);
+
+		for (int mark : studentMarks) {
+			if (mark < 40) {
+				lessThan40Count++;
+			}
+
+			if (mark >= 70) {
+				seventyOrMore++;
+			}
+		}
+
+		System.out.println("Students below 40%: " + lessThan40Count);
+		System.out.println("Students over 70%: " + seventyOrMore);
+
 
 	}
 
