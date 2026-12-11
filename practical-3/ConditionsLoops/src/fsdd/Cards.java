@@ -57,14 +57,27 @@ public class Cards {
 		/**
 		 * ****************************************************************
 		 * add your code in the following loop 
-		 * ****************************************************************
+		 * ***************************************************************
 		 */
+		
+
 		while (response != 'q' && index < 52) {
 			System.out.println(cards[index]);
 			
 			//Add a Scanner
-						
+			Scanner scanner = new Scanner(System.in);
+
+			System.out.println("Enter h, l or q, for higher, lower, or quit");
+			response = scanner.nextLine().charAt(0);
+
+			if (response == 'h' || response == 'l') {
+			System.out.println(cards[index]);
+			}
+
+
 			index++;
 		}//end of while loop
+
+		
 	}
 }

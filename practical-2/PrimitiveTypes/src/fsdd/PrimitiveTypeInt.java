@@ -76,6 +76,8 @@ public class PrimitiveTypeInt {// <--Hover over the class name
 		 * 
 		 */
 
+		answer = a * b * c * d * e;
+
 		System.out.println("The product of a * b * c * d * e is " + answer + " the answer should be 120");
 
 		/*
@@ -84,6 +86,8 @@ public class PrimitiveTypeInt {// <--Hover over the class name
 		 * 
 		 */
 
+		answer = 9/2;
+
 		System.out.println("integer division of 9 by 2 gives the answer " + answer + " the answer should be 4");
 
 		/*
@@ -91,6 +95,8 @@ public class PrimitiveTypeInt {// <--Hover over the class name
 		 * the remainder of the integer division of 9/2
 		 * 
 		 */
+
+		answer = 9 % 2;
 
 		System.out.println("The remainder of 9 / 2 is " + answer + " the answer should be 1 (hint %)");
 
@@ -149,6 +155,6 @@ public class PrimitiveTypeInt {// <--Hover over the class name
 	private static int addTwoIntegers(int a, int b) {
 		//add some code here
 		
-		return 0;
+		return a + b;
 	}
 }
